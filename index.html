@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyMind AI - Smart Financial Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> </head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MoneyMind <span class="highlight">AI</span></h1>
+            <p>ระบบจัดการการเงินอัจฉริยะเพื่ออนาคตของคุณ</p>
+        </header>
+
+        <main class="dashboard">
+            <section class="features-grid">
+                <div class="card ai-guardian">
+                    <h3>🛡️ AI Guardian</h3>
+                    <p>เตือนเงินเหลือรายวันแบบเรียลไทม์</p>
+                    <div class="status-badge">Active</div>
+                </div>
+
+                <div class="card emotional-detector">
+                    <h3>🎭 Emotional Detector</h3>
+                    <p>วิเคราะห์อารมณ์การใช้เงิน</p>
+                    <span class="data-text">วันนี้: ใช้เงินตามอารมณ์ 20%</span>
+                </div>
+
+                <div class="card money-leak">
+                    <h3>💧 Money Leak</h3>
+                    <p>ตรวจจุดเงินรั่วไหล</p>
+                    <div class="alert-box">พบการสมัครบริการที่ไม่ได้ใช้!</div>
+                </div>
+
+                <div class="card ai-life-planner">
+                    <h3>📅 AI Life Planner</h3>
+                    <p>แผนออมเงินรายวันในหน้า Target</p>
+                    <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                </div>
+            </section>
+
+            <section class="chart-section">
+                <h3>📈 Trend Matrix</h3>
+                <p>กราฟเส้นรายรับ-จ่ายส่วนทางกัน</p>
+                <canvas id="trendChart"></canvas>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
